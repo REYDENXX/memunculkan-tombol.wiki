@@ -1,1 +1,1 @@
-Welcome to the memunculkan-tombol wiki!
+Welcome to the memunculkan-tombol
